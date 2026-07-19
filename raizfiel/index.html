@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Raíz Fiel — Tienda para mascotas y animales de compañía</title>
+<meta name="description" content="Raíz Fiel: tienda ficticia de animales de compañía, alimentos y accesorios. Sitio de demostración creado por NCTS.">
+<link rel="icon" href="assets/images/brand/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- ============ BARRA INFORMATIVA SUPERIOR ============ -->
+<div class="barra-info">
+  <div class="contenedor">
+    <ul class="barra-info__lista">
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6-9-10a5 5 0 0 1 9-3 5 5 0 0 1 9 3c-2 4-9 10-9 10z"/></svg> Atención responsable en cada adopción</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> Orientación gratuita antes de adquirir una mascota</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="7" width="15" height="10" rx="2"/><path d="M16 10h4l3 3v4h-7"/><circle cx="6" cy="19" r="2"/><circle cx="18" cy="19" r="2"/></svg> Envío gratis en accesorios desde $899</li>
+    </ul>
+    <span class="barra-info__horario">Lun–Sáb · 9:00–19:00</span>
+  </div>
+</div>
+
+<!-- ============ ENCABEZADO ============ -->
+<header class="encabezado">
+  <div class="contenedor">
+    <a href="#inicio" class="marca">
+      <img src="assets/images/brand/logo.svg" alt="Logotipo de Raíz Fiel" class="marca__logo">
+      <span class="marca__texto">
+        <span class="marca__nombre">Raíz Fiel</span>
+        <span class="marca__lema">Cuidado con raíz, amor sin condiciones</span>
+      </span>
+    </a>
+
+    <nav class="nav-principal" aria-label="Navegación principal">
+      <a href="#inicio">Inicio</a>
+      <a href="#animales">Animales</a>
+      <a href="#alimentos">Alimentos</a>
+      <a href="#accesorios">Accesorios</a>
+      <a href="#promociones">Promociones</a>
+      <a href="#cuidados">Cuidados</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+
+    <div class="encabezado__acciones">
+      <label class="buscador-caja">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+        <input type="text" id="campo-busqueda" placeholder="Buscar animal o producto…" aria-label="Buscar">
+      </label>
+
+      <button class="icono-boton" id="btn-favoritos" aria-label="Ver favoritos">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+        <span class="icono-boton__conteo" id="conteo-favoritos" hidden>0</span>
+      </button>
+
+      <button class="icono-boton" id="btn-carrito" aria-label="Abrir carrito de compras">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1.5"/><circle cx="19" cy="21" r="1.5"/><path d="M2.5 3h2l2.6 12.6a2 2 0 0 0 2 1.6h8.4a2 2 0 0 0 2-1.6L21 8H6"/></svg>
+        <span class="icono-boton__conteo" id="conteo-carrito" hidden>0</span>
+      </button>
+
+      <a href="#animales" class="btn btn--primario" id="btn-explorar-header">Explorar catálogo</a>
+
+      <button class="btn-menu-movil" id="btn-menu-movil" aria-label="Abrir menú">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ============ MENÚ MÓVIL ============ -->
+<div class="menu-movil" id="menu-movil">
+  <div class="menu-movil__encabezado">
+    <img src="assets/images/brand/logo.svg" alt="Raíz Fiel" style="width:38px;height:38px;">
+    <button class="icono-boton" id="cerrar-menu-movil" aria-label="Cerrar menú">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+  </div>
+  <nav class="menu-movil__enlaces">
+    <a href="#inicio">Inicio</a>
+    <a href="#animales">Animales</a>
+    <a href="#alimentos">Alimentos</a>
+    <a href="#accesorios">Accesorios</a>
+    <a href="#promociones">Promociones</a>
+    <a href="#cuidados">Cuidados</a>
+    <a href="#nosotros">Nosotros</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+</div>
+
+<main>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="inicio">
+    <div class="contenedor">
+      <div class="hero__contenido">
+        <span class="hero__distintivo">
+          <span class="icono-hoja"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 21s-7-6-9-10a5 5 0 0 1 9-3 5 5 0 0 1 9 3c-2 4-9 10-9 10z"/></svg></span>
+          Bienestar animal responsable, siempre
+        </span>
+        <h1>Todo para darles una vida feliz, <em>sana y con raíz</em>.</h1>
+        <p class="hero__texto">Animales de compañía criados con responsabilidad, alimentos, accesorios y acompañamiento experto para cada etapa de su vida junto a ti.</p>
+        <div class="hero__acciones">
+          <a href="#animales" class="btn btn--primario">Ver animales</a>
+          <a href="#alimentos" class="btn btn--secundario">Explorar productos</a>
+        </div>
+        <div class="hero__stats">
+          <div>
+            <div class="hero__stat-num">20+</div>
+            <div class="hero__stat-label">Especies domésticas</div>
+          </div>
+          <div>
+            <div class="hero__stat-num">100%</div>
+            <div class="hero__stat-label">Cría legal y responsable</div>
+          </div>
+          <div>
+            <div class="hero__stat-num">4.8★</div>
+            <div class="hero__stat-label">Satisfacción de familias</div>
+          </div>
+        </div>
+      </div>
+      <div class="hero__visual">
+        <img src="assets/images/hero/hero-mascotas.svg" alt="Ilustración de un perro, un gato y un ave conviviendo en un entorno natural" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CATEGORÍAS PRINCIPALES ============ -->
+  <section class="seccion">
+    <div class="contenedor">
+      <div class="encabezado-seccion">
+        <div>
+          <span class="etiqueta">Explora Raíz Fiel</span>
+          <h2 class="titulo-seccion">Categorías principales</h2>
+        </div>
+      </div>
+      <div class="grid-categorias">
+        <a href="#animales" class="tarjeta-categoria">
+          <img src="assets/images/categories/animales.svg" alt="" class="tarjeta-categoria__icono">
+          <div><div class="tarjeta-categoria__nombre">Animales domésticos</div><div class="tarjeta-categoria__conteo">20 especies</div></div>
+        </a>
+        <a href="#alimentos" class="tarjeta-categoria" data-categoria="Alimentos">
+          <img src="assets/images/categories/alimentos.svg" alt="" class="tarjeta-categoria__icono">
+          <div><div class="tarjeta-categoria__nombre">Alimentos</div><div class="tarjeta-categoria__conteo">Nutrición completa</div></div>
+        </a>
+        <a href="#alimentos" class="tarjeta-categoria" data-categoria="Camas">
+          <img src="assets/images/categories/camas.svg" alt="" class="tarjeta-categoria__icono">
+          <div><div class="tarjeta-categoria__nombre">Camas y descanso</div><div class="tarjeta-categoria__conteo">Confort diario</div></div>
+        </a>
+        <a href="#alimentos" class="tarjeta-categoria" data-categoria="Correas">
+          <img src="assets/images/categories/paseo.svg" alt="" class="tarjeta-categoria__icono">
+          <div><div class="tarjeta-categoria__nombre">Paseo</div><div class="tarjeta-categoria__conteo">Collares y correas</div></div>
+        </a>
+        <a href="#alimentos" class="tarjeta-categoria" data-categoria="Juguetes">
+          <img src="assets/images/categories/juguetes.svg" alt="" class="tarjeta-categoria__icono">
+          <div><div class="tarjeta-categoria__nombre">Juguetes</div><div class="tarjeta-categoria__conteo">Estimulación y diversión</div></div>
+        </a>
+        <a href="#alimentos" class="tarjeta-categoria" data-categoria="Higiene">
+          <img src="assets/images/categories/higiene.svg" alt="" class="tarjeta-categoria__icono">
+          <div><div class="tarjeta-categoria__nombre">Higiene</div><div class="tarjeta-categoria__conteo">Cuidado y limpieza</div></div>
+        </a>
+        <a href="#alimentos" class="tarjeta-categoria" data-categoria="Transportadoras">
+          <img src="assets/images/categories/transporte.svg" alt="" class="tarjeta-categoria__icono">
+          <div><div class="tarjeta-categoria__nombre">Transporte</div><div class="tarjeta-categoria__conteo">Viajes seguros</div></div>
+        </a>
+        <a href="#promociones" class="tarjeta-categoria">
+          <img src="assets/images/categories/promociones.svg" alt="" class="tarjeta-categoria__icono">
+          <div><div class="tarjeta-categoria__nombre">Promociones</div><div class="tarjeta-categoria__conteo">Ofertas activas</div></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ANIMALES DOMÉSTICOS ============ -->
+  <section class="seccion seccion--suave" id="animales">
+    <div class="contenedor">
+      <div class="encabezado-seccion">
+        <div>
+          <span class="etiqueta">20 especies disponibles</span>
+          <h2 class="titulo-seccion">Animales domésticos</h2>
+          <p class="subtitulo-seccion">Todos nuestros animales provienen de cría legal y responsable. Cada ficha incluye lo que necesitas saber antes de decidir.</p>
+        </div>
+      </div>
+
+      <div class="filtros" id="filtros-animales" role="tablist" aria-label="Filtrar animales por tipo"></div>
+
+      <div class="grid-animales" id="grid-animales"></div>
+    </div>
+  </section>
+
+  <!-- ============ BIENESTAR ANIMAL ============ -->
+  <section class="seccion" id="cuidados">
+    <div class="contenedor">
+      <div class="bienestar">
+        <div>
+          <span class="etiqueta" style="color:var(--amarillo)">Compromiso obligatorio</span>
+          <h2 class="bienestar__titulo">Adquirir un animal es una responsabilidad, no una compra impulsiva.</h2>
+          <p class="bienestar__texto">En Raíz Fiel acompañamos cada proceso de adopción o adquisición con orientación real, para asegurar que el hogar y el animal sean compatibles a largo plazo.</p>
+        </div>
+        <div class="bienestar__lista">
+          <div class="bienestar__item">
+            <div class="bienestar__item-icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M9 12l2 2 4-4"/></svg></div>
+            <div class="bienestar__item-texto"><strong>Orientación previa</strong>Un especialista revisa contigo las necesidades reales del animal antes de decidir.</div>
+          </div>
+          <div class="bienestar__item">
+            <div class="bienestar__item-icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-6 9 6v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></div>
+            <div class="bienestar__item-texto"><strong>Verificación de espacio</strong>Confirmamos que el hogar cuente con el espacio adecuado para cada especie.</div>
+          </div>
+          <div class="bienestar__item">
+            <div class="bienestar__item-icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg></div>
+            <div class="bienestar__item-texto"><strong>Guía básica de cuidados</strong>Entregamos información esencial de alimentación, espacio y manejo.</div>
+          </div>
+          <div class="bienestar__item">
+            <div class="bienestar__item-icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6-9-10a5 5 0 0 1 9-3 5 5 0 0 1 9 3c-2 4-9 10-9 10z"/></svg></div>
+            <div class="bienestar__item-texto"><strong>Recomendación veterinaria</strong>Sugerimos revisión con un médico veterinario dentro de la primera semana.</div>
+          </div>
+          <div class="bienestar__item">
+            <div class="bienestar__item-icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M3 6h18M3 18h18"/></svg></div>
+            <div class="bienestar__item-texto"><strong>Sin envíos de animales vivos</strong>La entrega es siempre presencial, nunca por paquetería.</div>
+          </div>
+          <div class="bienestar__item">
+            <div class="bienestar__item-icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0z"/></svg></div>
+            <div class="bienestar__item-texto"><strong>Documentación sanitaria</strong>Cada animal se entrega con una cartilla de salud simulada.</div>
+          </div>
+          <div class="bienestar__nota">
+            No se entregan animales a menores de edad sin la presencia y autorización de un responsable adulto. Este proceso busca transmitir que adquirir un animal implica un compromiso de bienestar a largo plazo.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PRODUCTOS ============ -->
+  <section class="seccion seccion--beige" id="alimentos">
+    <div class="contenedor">
+      <div class="encabezado-seccion">
+        <div>
+          <span class="etiqueta" id="accesorios">Catálogo completo</span>
+          <h2 class="titulo-seccion">Alimentos y accesorios</h2>
+          <p class="subtitulo-seccion">Todo lo esencial para el día a día: nutrición, descanso, paseo, higiene y más.</p>
+        </div>
+      </div>
+
+      <div class="filtros" id="filtros-productos" role="tablist" aria-label="Filtrar productos por categoría"></div>
+
+      <div class="grid-productos" id="grid-productos"></div>
+    </div>
+  </section>
+
+  <!-- ============ PROMOCIONES ============ -->
+  <section class="seccion" id="promociones">
+    <div class="contenedor">
+      <div class="encabezado-seccion">
+        <div>
+          <span class="etiqueta">Por tiempo limitado</span>
+          <h2 class="titulo-seccion">Promociones activas</h2>
+          <p class="subtitulo-seccion">Descuentos ficticios de demostración aplicados a productos seleccionados del catálogo.</p>
+        </div>
+      </div>
+      <div class="grid-productos" id="grid-promociones"></div>
+    </div>
+  </section>
+
+  <!-- ============ NOSOTROS ============ -->
+  <section class="seccion seccion--suave" id="nosotros">
+    <div class="contenedor nosotros">
+      <div>
+        <span class="etiqueta">Nuestra historia</span>
+        <h2 class="titulo-seccion">Una tienda pensada desde el respeto por cada especie.</h2>
+        <p class="subtitulo-seccion" style="margin-top:14px;max-width:520px;">
+          Raíz Fiel nació de la idea de que cuidar a un animal empieza mucho antes de llevarlo a casa: con información honesta, espacios adecuados y acompañamiento real. Trabajamos con criadores responsables y priorizamos siempre el bienestar por encima de la venta.
+        </p>
+        <div class="nosotros__stats">
+          <div class="nosotros__stat"><div class="nosotros__stat-num">8</div><div class="nosotros__stat-label">Años de trayectoria (ficticia)</div></div>
+          <div class="nosotros__stat"><div class="nosotros__stat-num">20</div><div class="nosotros__stat-label">Especies domésticas</div></div>
+          <div class="nosotros__stat"><div class="nosotros__stat-num">+30</div><div class="nosotros__stat-label">Criadores aliados</div></div>
+          <div class="nosotros__stat"><div class="nosotros__stat-num">4.8/5</div><div class="nosotros__stat-label">Calificación promedio</div></div>
+        </div>
+      </div>
+      <div class="nosotros__valores">
+        <div class="valor-item">
+          <div class="valor-item__icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6-9-10a5 5 0 0 1 9-3 5 5 0 0 1 9 3c-2 4-9 10-9 10z"/></svg></div>
+          <div><div class="valor-item__titulo">Bienestar primero</div><div class="valor-item__texto">Cada decisión de catálogo prioriza la salud y el entorno del animal.</div></div>
+        </div>
+        <div class="valor-item">
+          <div class="valor-item__icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M9 12l2 2 4-4"/></svg></div>
+          <div><div class="valor-item__titulo">Transparencia</div><div class="valor-item__texto">Información clara de edad, cuidados y compatibilidad familiar en cada ficha.</div></div>
+        </div>
+        <div class="valor-item">
+          <div class="valor-item__icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21c0-4 4-6 9-6s9 2 9 6M12 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8z"/></svg></div>
+          <div><div class="valor-item__titulo">Acompañamiento humano</div><div class="valor-item__texto">Un equipo real orienta cada adopción, sin presión ni prisas.</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TESTIMONIOS ============ -->
+  <section class="seccion">
+    <div class="contenedor">
+      <div class="encabezado-seccion">
+        <div>
+          <span class="etiqueta">Familias Raíz Fiel</span>
+          <h2 class="titulo-seccion">Lo que dicen quienes ya viven con su mascota</h2>
+        </div>
+      </div>
+      <div class="grid-testimonios">
+        <div class="tarjeta-testimonio">
+          <div class="tarjeta-testimonio__estrellas">★★★★★</div>
+          <p class="tarjeta-testimonio__texto">"La orientación previa fue justo lo que necesitábamos para saber si un conejo se adaptaría a nuestro departamento."</p>
+          <div class="tarjeta-testimonio__autor">
+            <div class="tarjeta-testimonio__avatar">MJ</div>
+            <div><div class="tarjeta-testimonio__nombre">Mariana J.</div><div class="tarjeta-testimonio__detalle">Adoptó a Café</div></div>
+          </div>
+        </div>
+        <div class="tarjeta-testimonio">
+          <div class="tarjeta-testimonio__estrellas">★★★★★</div>
+          <p class="tarjeta-testimonio__texto">"Nos explicaron con calma el espacio que necesita un hurón antes de decidir. Se sintió honesto, no una venta rápida."</p>
+          <div class="tarjeta-testimonio__autor">
+            <div class="tarjeta-testimonio__avatar">DL</div>
+            <div><div class="tarjeta-testimonio__nombre">Diego L.</div><div class="tarjeta-testimonio__detalle">En lista de espera por Milo</div></div>
+          </div>
+        </div>
+        <div class="tarjeta-testimonio">
+          <div class="tarjeta-testimonio__estrellas">★★★★★</div>
+          <p class="tarjeta-testimonio__texto">"El kit de higiene y la cama ortopédica llegaron en excelente estado. Se nota la calidad en cada detalle."</p>
+          <div class="tarjeta-testimonio__autor">
+            <div class="tarjeta-testimonio__avatar">RS</div>
+            <div><div class="tarjeta-testimonio__nombre">Renata S.</div><div class="tarjeta-testimonio__detalle">Cliente de accesorios</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACTO ============ -->
+  <section class="seccion seccion--beige" id="contacto">
+    <div class="contenedor contacto">
+      <div class="formulario">
+        <span class="etiqueta">Escríbenos</span>
+        <h2 class="titulo-seccion" style="margin-bottom:20px;">Solicita orientación gratuita</h2>
+        <form id="formulario-contacto">
+          <div class="campo-fila">
+            <div class="campo"><label for="f-nombre">Nombre</label><input type="text" id="f-nombre" required></div>
+            <div class="campo"><label for="f-correo">Correo electrónico</label><input type="email" id="f-correo" required></div>
+          </div>
+          <div class="campo">
+            <label for="f-interes">Me interesa</label>
+            <select id="f-interes">
+              <option>Adoptar o adquirir un animal</option>
+              <option>Alimentos y accesorios</option>
+              <option>Orientación antes de decidir</option>
+              <option>Otro</option>
+            </select>
+          </div>
+          <div class="campo"><label for="f-mensaje">Mensaje</label><textarea id="f-mensaje" required></textarea></div>
+          <button type="submit" class="btn btn--primario btn--full">Enviar solicitud</button>
+        </form>
+      </div>
+      <div>
+        <span class="etiqueta">Visítanos</span>
+        <h2 class="titulo-seccion" style="margin-bottom:20px;">Estamos para orientarte</h2>
+        <div class="info-contacto__item">
+          <div class="info-contacto__icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-6 9 6v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></div>
+          <div><div class="info-contacto__titulo">Tienda de demostración</div><div class="info-contacto__texto">Dirección ficticia — Ciudad de México, México</div></div>
+        </div>
+        <div class="info-contacto__item">
+          <div class="info-contacto__icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+          <div><div class="info-contacto__titulo">Horario de atención</div><div class="info-contacto__texto">Lunes a sábado, 9:00–19:00 h</div></div>
+        </div>
+        <div class="info-contacto__item">
+          <div class="info-contacto__icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .3 2 .6 3a2 2 0 0 1-.5 2L8 10a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2-.5c1 .3 2 .5 3 .6a2 2 0 0 1 1.7 2z"/></svg></div>
+          <div><div class="info-contacto__titulo">Contacto directo</div><div class="info-contacto__texto">(55) 000 000 0000 (ficticio)</div></div>
+        </div>
+        <div class="mapa-simulado">Mapa de ubicación (demostrativo)</div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ PIE DE PÁGINA ============ -->
+<footer class="pie">
+  <div class="contenedor">
+    <div class="pie__grid">
+      <div>
+        <div class="pie__marca">
+          <img src="assets/images/brand/logo.svg" alt="" style="width:34px;height:34px;">
+          <span>Raíz Fiel</span>
+        </div>
+        <p class="pie__desc">Tienda ficticia de animales domésticos, alimentos y accesorios, creada como demostración de diseño y desarrollo frontend.</p>
+        <div class="pie__redes">
+          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
+          <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+          <a href="#" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <div class="pie__titulo">Explora</div>
+        <div class="pie__enlaces">
+          <a href="#animales">Animales domésticos</a>
+          <a href="#alimentos">Alimentos</a>
+          <a href="#alimentos">Accesorios</a>
+          <a href="#promociones">Promociones</a>
+        </div>
+      </div>
+      <div>
+        <div class="pie__titulo">La tienda</div>
+        <div class="pie__enlaces">
+          <a href="#nosotros">Nosotros</a>
+          <a href="#cuidados">Bienestar animal</a>
+          <a href="#contacto">Contacto</a>
+        </div>
+      </div>
+      <div>
+        <div class="pie__titulo">Ayuda</div>
+        <div class="pie__enlaces">
+          <a href="#contacto">Orientación gratuita</a>
+          <a href="#contacto">Preguntas frecuentes</a>
+          <a href="#contacto">Política de bienestar</a>
+        </div>
+      </div>
+      <div>
+        <div class="pie__titulo">Boletín</div>
+        <p class="pie__desc" style="margin-bottom:12px;">Consejos de cuidado y novedades del catálogo, sin spam.</p>
+        <div class="campo" style="display:flex;gap:8px;margin:0;">
+          <input type="email" placeholder="tu@correo.com" style="background:rgba(255,254,251,0.06);border-color:rgba(223,243,232,0.2);color:var(--blanco-calido);">
+        </div>
+        <button class="btn btn--claro btn--sm" style="margin-top:10px;" id="btn-suscribir">Suscribirme</button>
+      </div>
+    </div>
+    <div class="pie__inferior">
+      <span>© 2026 Raíz Fiel. Tienda ficticia con fines de demostración.</span>
+      <span class="pie__demo">Sitio de demostración creado por NCTS.</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ MODAL FICHA DE ANIMAL ============ -->
+<div class="modal-fondo" id="modal-fondo">
+  <div class="modal-ficha" role="dialog" aria-modal="true" id="modal-ficha">
+    <button class="modal-ficha__cerrar" id="cerrar-modal" aria-label="Cerrar ficha">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+    <div class="modal-ficha__contenido" id="modal-ficha-contenido"></div>
+  </div>
+</div>
+
+<!-- ============ CARRITO LATERAL ============ -->
+<div class="panel-fondo" id="panel-fondo"></div>
+<aside class="panel-lateral" id="panel-carrito" aria-label="Carrito de compras">
+  <div class="panel-lateral__encabezado">
+    <span class="panel-lateral__titulo">Tu carrito (demostración)</span>
+    <button class="panel-lateral__cerrar" id="cerrar-carrito" aria-label="Cerrar carrito">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+  </div>
+  <div class="panel-lateral__cuerpo" id="cuerpo-carrito"></div>
+  <div class="panel-lateral__pie" id="pie-carrito"></div>
+</aside>
+
+<!-- ============ TOAST ============ -->
+<div class="toast" id="toast">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M9 12l2 2 4-4"/></svg>
+  <span id="toast-texto">Listo</span>
+</div>
+
+<script src="js/data.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>

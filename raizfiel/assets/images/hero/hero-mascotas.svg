@@ -1,0 +1,67 @@
+<svg viewBox="0 0 900 640" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<radialGradient id="bgGrad" cx="50%" cy="35%" r="75%">
+<stop offset="0%" stop-color="#F1FAF5"/>
+<stop offset="100%" stop-color="#DFF3E8"/>
+</radialGradient>
+</defs>
+<rect width="900" height="640" fill="url(#bgGrad)"/>
+<circle cx="700" cy="140" r="120" fill="#F4EFE6" opacity="0.6"/>
+<path d="M0 520 Q225 470 450 520 T900 520 V640 H0 Z" fill="#2E7D5B" opacity="0.14"/>
+<path d="M0 560 Q225 520 450 560 T900 560 V640 H0 Z" fill="#1F6046" opacity="0.10"/>
+
+<!-- leaves scattered -->
+<g fill="#2E7D5B" opacity="0.5">
+<path d="M120 90 C100 110 100 140 120 155 C140 140 140 110 120 90 Z"/>
+<path d="M790 460 C770 480 770 510 790 525 C810 510 810 480 790 460 Z"/>
+<path d="M60 380 C40 400 40 430 60 445 C80 430 80 400 60 380 Z"/>
+</g>
+
+<!-- DOG (left) -->
+<g transform="translate(150,300)">
+<ellipse cx="0" cy="140" rx="95" ry="34" fill="#21352D" opacity="0.06"/>
+<ellipse cx="-55" cy="10" rx="30" ry="42" fill="#1F6046" transform="rotate(-20 -55 10)"/>
+<ellipse cx="65" cy="10" rx="30" ry="42" fill="#1F6046" transform="rotate(20 65 10)"/>
+<ellipse cx="5" cy="60" rx="80" ry="70" fill="#E58A45"/>
+<ellipse cx="5" cy="90" rx="42" ry="32" fill="#FFFEFB"/>
+<circle cx="-22" cy="45" r="10" fill="#21352D"/>
+<circle cx="32" cy="45" r="10" fill="#21352D"/>
+<ellipse cx="5" cy="85" rx="11" ry="9" fill="#21352D"/>
+<path d="M5 94 Q5 108 -12 112" stroke="#21352D" stroke-width="5" fill="none" stroke-linecap="round"/>
+</g>
+
+<!-- CAT (center) -->
+<g transform="translate(430,260)">
+<ellipse cx="0" cy="170" rx="100" ry="36" fill="#21352D" opacity="0.06"/>
+<path d="M-70 -40 L-95 20 L-35 5 Z" fill="#2E7D5B"/>
+<path d="M70 -40 L95 20 L35 5 Z" fill="#2E7D5B"/>
+<ellipse cx="0" cy="70" rx="88" ry="78" fill="#2E7D5B"/>
+<circle cx="-25" cy="55" r="9" fill="#21352D"/>
+<circle cx="25" cy="55" r="9" fill="#21352D"/>
+<path d="M0 68 L-9 82 L9 82 Z" fill="#21352D"/>
+<path d="M-15 88 Q0 98 15 88" stroke="#21352D" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M-30 60 L-70 50 M-30 68 L-72 68 M-30 76 L-70 84" stroke="#21352D" stroke-width="3" stroke-linecap="round" opacity="0.5"/>
+<path d="M30 60 L70 50 M30 68 L72 68 M30 76 L70 84" stroke="#21352D" stroke-width="3" stroke-linecap="round" opacity="0.5"/>
+<ellipse cx="0" cy="150" rx="55" ry="40" fill="#F4EFE6"/>
+</g>
+
+<!-- BIRD (right, perched) -->
+<g transform="translate(700,340)">
+<ellipse cx="0" cy="80" rx="70" ry="60" fill="#F4C95D"/>
+<circle cx="10" cy="20" r="34" fill="#F4C95D"/>
+<path d="M40 20 L68 28 L40 38 Z" fill="#E58A45"/>
+<circle cx="22" cy="12" r="6" fill="#21352D"/>
+<path d="M-50 90 Q-90 78 -95 115 Q-55 122 -40 100 Z" fill="#2E7D5B"/>
+<path d="M-25 10 Q10 -6 30 8" stroke="#1F6046" stroke-width="6" fill="none" stroke-linecap="round"/>
+</g>
+
+<!-- little paw prints trail -->
+<g fill="#1F6046" opacity="0.25">
+<circle cx="330" cy="500" r="7"/>
+<circle cx="312" cy="518" r="5"/>
+<circle cx="348" cy="518" r="5"/>
+<circle cx="380" cy="480" r="7"/>
+<circle cx="362" cy="498" r="5"/>
+<circle cx="398" cy="498" r="5"/>
+</g>
+</svg>

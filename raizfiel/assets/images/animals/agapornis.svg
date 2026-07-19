@@ -1,0 +1,10 @@
+<svg viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg" role="img">
+<circle cx="120" cy="120" r="118" fill="#DFF3E8"/>
+
+<ellipse cx="120" cy="150" rx="50" ry="46" fill="#E58A45"/>
+<circle cx="120" cy="94" r="27" fill="#2E7D5B"/>
+<path d="M147 94 L168 100 L147 106 Z" fill="#F4C95D"/>
+<circle cx="130" cy="88" r="5" fill="#21352D"/>
+<path d="M86 155 Q60 148 54 170 Q78 175 88 160 Z" fill="#1F6046"/>
+
+</svg>
